@@ -1,18 +1,18 @@
 {
-  "collected_at": "2026-11-30T21:20:13.914030+00:00",
-  "completed_games": 178,
+  "collected_at": "2026-12-01T10:48:47.043329+00:00",
+  "completed_games": 179,
   "files_sha256": {
     "LA.json": "b49bae22cfb31e989fa348ae50376c8161654a2b6d1a421417af458026e6ee51",
     "ari.json": "c5deedbc6178acccc209655fdb519141c16ebc47bcd9d773dc25a72122c90b67",
     "atl.json": "05e03ae2e93d53078133634b36d8708af2a85d49ccaa92fd14585968076d6168",
     "bal.json": "4a538b59afc4e4c64152cc31275856c6c708f772a85e7025f4a1cabe988b0b15",
     "buf.json": "fc80e5bcd504edb299910660f3c9c35edc4c157f18cc5e7c47282fd7d8d9c22e",
-    "car.json": "4d2c220f20fdc3183311aaa46d0bb481378bdcf41494093ea2069154794449c6",
+    "car.json": "f27d6e7d3f7daa1e272e58a6948fac88de863ac93c287ea0f6a5bbb60092a902",
     "chi.json": "9ee8ed4f671f3f3ad7a4fde52498bc202cc81ac8d40aa351fedcd2562966162f",
     "cin.json": "f18f0fda67d9cdc1681c8b8fee6261fc3cb833b4f27a862b93f92f3d181eb130",
     "cle.json": "5491c55561834d9d47ace8919cb73ad1b6e9d636837b31df5335c6cd838fe6ec",
     "dal.json": "d7e08181416bee100c07a4d323ecdd694462e2a0e7eacc1649558b8b1a70e3a2",
-    "data.json": "540c4c30d96433985d09fc306feaf16fa337bc829b255b499ac136a15477f68d",
+    "data.json": "727623f0930ab3a29f3cf4a3d52fc9114179e8c632beb19ab01fff12b29389c1",
     "den.json": "4833ba53d2bd8a09d8cebb9d41c2489d8080bbb235e84bdd57a29c525711156e",
     "det.json": "d284e46a06d0266e5e4a0f95043e7dfa8be19827df083b56882c78e934025308",
     "gb.json": "f2e6ce41fc867d8a8f948274f8d3af33d5a6417a39ea26022c4ea0ae0bdcd6ae",
@@ -32,11 +32,11 @@
     "nyj.json": "6713ae20af4f197a7bfa559d1b8fc7c6d1f1953a4dfa475a1e99c858af6c5ae9",
     "phi.json": "572710d759c8e6db79100c5e550618eb6fab1dd694260e128d4f5e137578ccac",
     "pit.json": "db70b653e0236ac7145dd7f2b23b5efc21d18e73d706c60d3a3cae0b91d38dd7",
-    "schedule.json": "b4c27b0586bd08d9e570a92488fefded37c231de973f830358c8eb90946a44a1",
+    "schedule.json": "289aee062f2c1a7e9971e4b653f80ece90dc6f552c5d5f53f725382d91c38eb4",
     "sea.json": "414513b0e8c2a6d3854e7b7191d318c37f93dfbf2e571e21855d4d651cb9f0b3",
     "sf.json": "b93368e467e239e7455df120df0d96f886a128d516333ab1bbcced2f224ab363",
-    "tb.json": "61b2f44a59ba5037495d37fe96442ecacd03b06f7dff2c29af593c09c4532f61",
-    "team_stats.json": "8aeb4583cf357c59c64dcc19b9f05741cd8b64a632c60eab5e169b01244812c4",
+    "tb.json": "d913d2694cfda8cd37b008b501ee2b20e68ea6f96b1c563d51abf0f1830d880f",
+    "team_stats.json": "97490781e763b378a47a930af396c0beaada170f733e1e72364f8791beebff54",
     "teams.json": "1f0c0f906ed30a59b212b5367c034dc4af9a5cde9521da829646975e30f191ea",
     "ten.json": "44aae424f288ffb7c9ea1a2d49aca5e8e65b8a1f740c0830678a265e9452c80d",
     "was.json": "0ee07d1c8ca38011592b3468e0a8570e1d52a51be2006d48aad9005c24908c6a",
@@ -53,22 +53,22 @@
   "season_type": "REG",
   "sources": [
     {
-      "sha256": "601a3141a6d38a692de0f3804636340aea7a50e099dd3d26f81625e25ef5e761",
+      "sha256": "eeaa27c6c28c09754140f207a78f26f928c7ff94fa7116cfe752f6afdef5ca9e",
       "status": "available",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
     {
-      "sha256": "ae970bd5612bcd3be55f982ac090173be9fc6f8331f252fcb59d846e9ffbf822",
+      "sha256": "54802681ace138f452d85711cafd76fb1b0b8a8bd0e7aefb6d8811b75a9964f5",
       "status": "available",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2026.csv"
     },
     {
-      "sha256": "d4cc5df5303efa166f07982103a1e6896d36ba475fbafc96e2c1627843329e3a",
+      "sha256": "9ba4411b82ee7fda8b6d79c08ff0d64d2219c1b6edbfd4f5b98bdd86b162623c",
       "status": "available",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_reg_2026.csv"
     }
   ],
   "statistics_status": "available",
   "team_count": 32,
-  "weekly_stat_records": 356
+  "weekly_stat_records": 358
 }
