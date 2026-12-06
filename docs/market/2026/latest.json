@@ -1361,7 +1361,7 @@
       "kickoff": "2026-12-08T01:15:00+00:00",
       "market_favorite": "SEA",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-06T13:31:36.167488+00:00",
+      "observed_at": "2026-12-06T21:53:39.657036+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873108/competitions/401873108/odds?limit=100",
@@ -1373,7 +1373,7 @@
           "home_moneyline": -329.0,
           "home_probability": 0.7367855937662975,
           "home_spread": -7.0,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -1441,29 +1441,29 @@
       "week": 13
     },
     {
-      "away_probability": 0.5552803422652557,
+      "away_probability": 0.5447468516584222,
       "away_team": "HOU",
       "espn_event_id": "401873107",
       "game_id": "2026_13_HOU_PIT",
-      "home_probability": 0.44471965773474437,
+      "home_probability": 0.4552531483415778,
       "home_spread": 2.5,
       "home_team": "PIT",
       "kickoff": "2026-12-07T01:20:00+00:00",
       "market_favorite": "HOU",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-06T13:31:36.167488+00:00",
+      "observed_at": "2026-12-06T21:53:39.657036+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873107/competitions/401873107/odds?limit=100",
       "sportsbook_count": 1,
       "sportsbooks": [
         {
-          "away_moneyline": -137.0,
-          "away_probability": 0.5552803422652556,
-          "home_moneyline": 116.0,
-          "home_probability": 0.44471965773474437,
+          "away_moneyline": -131.0,
+          "away_probability": 0.5447468516584222,
+          "home_moneyline": 111.0,
+          "home_probability": 0.4552531483415778,
           "home_spread": 2.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
