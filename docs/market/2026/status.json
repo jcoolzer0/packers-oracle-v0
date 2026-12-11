@@ -1,7 +1,7 @@
 {
-  "attempted_at": "2026-12-10T14:30:02.425102+00:00",
+  "attempted_at": "2026-12-11T07:37:45.305974+00:00",
   "errors": [],
-  "observations_collected": 31,
+  "observations_collected": 30,
   "schema_version": 1,
   "status": "ok"
 }
