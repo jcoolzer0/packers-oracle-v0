@@ -1,6 +1,6 @@
 {
-  "collected_at": "2026-12-10T14:21:12.548730+00:00",
-  "completed_games": 193,
+  "collected_at": "2026-12-11T07:35:41.271155+00:00",
+  "completed_games": 194,
   "files_sha256": {
     "LA.json": "dd760dab6393fb8fc3d9c1bb46a80c32bf5c7311d46185330dd477ad44aa9183",
     "ari.json": "a5eef642184e61154fcd632e677b749b1bc419aa0cf5a826ffb8ebdad189cd4c",
@@ -12,7 +12,7 @@
     "cin.json": "605e459b5560debae4bd2cbe0d54c991afa0f32dafb9b50fbb3a7ae236e7e76a",
     "cle.json": "f4a133d9ee4d60eb425432f30f57ba04ff3b29f34b4e3587285579a26cc7e6d4",
     "dal.json": "56c7e0b3e36c3a6888771d22ec376bf101cd46d5ed4513a65bcaed8c07913598",
-    "data.json": "4ea91b56076d6eb14b941e6d212c729a2fcac81392d002f9ac386caed59d94ee",
+    "data.json": "4274ce8d2d2ee7e0cbdad42aa1bdd7bb663ada1eb24c03794b8b6564b3adc829",
     "den.json": "5833121d60340884f8eb8bf375df69b5a08ffb7e7d47d1da5059718eab67fc60",
     "det.json": "455ec75111840d3c0853a1abe8d0d23136e43077513b9a9a0e9570c89b4c445e",
     "gb.json": "08880a0e886316020562b5cae8bd07950ad23ac22dc27bc6172ba704df34e775",
@@ -25,18 +25,18 @@
     "lar.json": "dd760dab6393fb8fc3d9c1bb46a80c32bf5c7311d46185330dd477ad44aa9183",
     "lv.json": "ee00b9a7d1ac1c0ac54366c971d9ba56d0c10c17156bde58c57a4dfa1f2f87f7",
     "mia.json": "258eca85409ad1115020fafce72ebbe9699ec2339e8b0e282f9c6a9829dc6b75",
-    "min.json": "b60a13a3e1a3acd8d922d8d42ba097cae0e591804c6f4480742d3b68592a2335",
-    "ne.json": "021af49e9409bcac2219f18de0e6896416248faf46c6437ee511484d38bba149",
+    "min.json": "bf6237b72a3798154d850b8d9976e6d6a9bc1ac807923924365fd8704cacf882",
+    "ne.json": "7eb3a9e7e74d23886a1628ce118f436e43767a9dd9cd5b297d0a15aba18f36eb",
     "no.json": "e62ab75c0bfc9c60f35f16c737e3d28231da6ff8fe9ff6dedd2a295821c3e2a7",
     "nyg.json": "59193365bffc0759623df4a4077b04e907af22225f4adb0d79c8477b3a978689",
     "nyj.json": "ede20e9ab8c4ff511c0913a8c99192ffd8af9503d1e0ab7cd672739b65939881",
     "phi.json": "75a15da0e38a4d638fb9d4a51a6e043251cab88f3120fea60b31b0fb1cb3ea2a",
     "pit.json": "70c83cd5b0c15a6318b054c4b45b7f683bb83afbc366e23c45b1b268b2a67112",
-    "schedule.json": "4d4cc099c38bc5c2282f00ab9227f21deb360a8b19c16c28b72e4e94fd7215b6",
+    "schedule.json": "b2c9b3cf0a1615732ae95f0b099a86ffc0830edf86e38762c595b992bdc5d892",
     "sea.json": "943d48e93e35a7dbb28baeeed3eac597dcdf87b805ffc8b0fc2c1716e542e3fe",
     "sf.json": "1a2ca9a212dd23a4cdbc2beef193e238f9375278ed1b614025bb0a1d57b16bb4",
     "tb.json": "cfe060350f265876ebf5e6246db66634b7a6a998e17df8d2865ee7120297ebbb",
-    "team_stats.json": "600904775a0fa2e24414419fe3e757b2509a0fb4f920ba882776912b001f473c",
+    "team_stats.json": "a6b8ff7a4a0451d8c33e51e3c799cae33b4fb5e1583e4740cb443da832c6f9ec",
     "teams.json": "1f0c0f906ed30a59b212b5367c034dc4af9a5cde9521da829646975e30f191ea",
     "ten.json": "39d32df7eb5e84dc8d1d4cb8da853100fe57702d30dfd8f9d4ad38d9575b97db",
     "was.json": "6a18dcf5b938ec550a2f60117ffb2dbd2aab2a7ff3a23fc991ba2ab387fa441d",
@@ -53,22 +53,22 @@
   "season_type": "REG",
   "sources": [
     {
-      "sha256": "9ca3df38e76dcb2695cabd1a4258f5b113026039898ab7ed7fdd5ef984262e89",
+      "sha256": "283be4bee4424a533ea54665676763187351c3c972586f61a195573a042f0ca3",
       "status": "available",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
     {
-      "sha256": "6df38c4ec17fb4949eb6ff97ea5616e10efe223e8e6adfe8c569df3714bed557",
+      "sha256": "9800c32b00fd9e1691fe1610755a8e156f8dd25f34f1a4c9020355a191d68b19",
       "status": "available",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_week_2026.csv"
     },
     {
-      "sha256": "b30ca23c08e280d14049895c4117ca1a27d3f40d83535c4197f9134013a8b648",
+      "sha256": "6e49bc2d8a04e87ce0cbe0e15ca8d0f553ebee7e70727ad7c0d343547a3c92fb",
       "status": "available",
       "url": "https://github.com/nflverse/nflverse-data/releases/download/stats_team/stats_team_reg_2026.csv"
     }
   ],
   "statistics_status": "available",
   "team_count": 32,
-  "weekly_stat_records": 386
+  "weekly_stat_records": 388
 }
