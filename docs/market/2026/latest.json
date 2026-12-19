@@ -2131,29 +2131,29 @@
       "week": 14
     },
     {
-      "away_probability": 0.3101454354301735,
+      "away_probability": 0.30806668737703224,
       "away_team": "ATL",
       "espn_event_id": "401873127",
       "game_id": "2026_15_ATL_WSH",
-      "home_probability": 0.6898545645698265,
+      "home_probability": 0.6919333126229678,
       "home_spread": -5.5,
       "home_team": "WSH",
       "kickoff": "2026-12-20T18:00:00+00:00",
       "market_favorite": "WSH",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873127/competitions/401873127/odds?limit=100",
       "sportsbook_count": 1,
       "sportsbooks": [
         {
-          "away_moneyline": 210.0,
-          "away_probability": 0.3101454354301734,
-          "home_moneyline": -254.0,
-          "home_probability": 0.6898545645698265,
+          "away_moneyline": 212.0,
+          "away_probability": 0.3080666873770322,
+          "home_moneyline": -257.0,
+          "home_probability": 0.6919333126229678,
           "home_spread": -5.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2161,29 +2161,29 @@
       "week": 15
     },
     {
-      "away_probability": 0.4402054292002935,
+      "away_probability": 0.4383491878717327,
       "away_team": "BAL",
       "espn_event_id": "401873128",
       "game_id": "2026_15_BAL_PIT",
-      "home_probability": 0.5597945707997065,
+      "home_probability": 0.5616508121282673,
       "home_spread": -2.5,
       "home_team": "PIT",
       "kickoff": "2026-12-20T18:00:00+00:00",
       "market_favorite": "PIT",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873128/competitions/401873128/odds?limit=100",
       "sportsbook_count": 1,
       "sportsbooks": [
         {
-          "away_moneyline": 118.0,
-          "away_probability": 0.4402054292002935,
-          "home_moneyline": -140.0,
-          "home_probability": 0.5597945707997065,
+          "away_moneyline": 119.0,
+          "away_probability": 0.4383491878717329,
+          "home_moneyline": -141.0,
+          "home_probability": 0.5616508121282673,
           "home_spread": -2.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2191,29 +2191,29 @@
       "week": 15
     },
     {
-      "away_probability": 0.39176293319939726,
+      "away_probability": 0.390291151501339,
       "away_team": "CHI",
       "espn_event_id": "401873126",
       "game_id": "2026_15_CHI_BUF",
-      "home_probability": 0.6082370668006027,
+      "home_probability": 0.609708848498661,
       "home_spread": -3.0,
       "home_team": "BUF",
       "kickoff": "2026-12-20T01:20:00+00:00",
       "market_favorite": "BUF",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873126/competitions/401873126/odds?limit=100",
       "sportsbook_count": 1,
       "sportsbooks": [
         {
-          "away_moneyline": 145.0,
-          "away_probability": 0.3917629331993973,
-          "home_moneyline": -173.0,
-          "home_probability": 0.6082370668006027,
+          "away_moneyline": 146.0,
+          "away_probability": 0.390291151501339,
+          "home_moneyline": -174.0,
+          "home_probability": 0.609708848498661,
           "home_spread": -3.0,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2221,29 +2221,29 @@
       "week": 15
     },
     {
-      "away_probability": 0.6247507085126482,
+      "away_probability": 0.6220187393526405,
       "away_team": "CIN",
       "espn_event_id": "401873129",
       "game_id": "2026_15_CIN_CAR",
-      "home_probability": 0.3752492914873517,
+      "home_probability": 0.3779812606473595,
       "home_spread": 3.5,
       "home_team": "CAR",
       "kickoff": "2026-12-20T18:00:00+00:00",
       "market_favorite": "CIN",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873129/competitions/401873129/odds?limit=100",
       "sportsbook_count": 1,
       "sportsbooks": [
         {
-          "away_moneyline": -186.0,
-          "away_probability": 0.6247507085126481,
-          "home_moneyline": 156.0,
-          "home_probability": 0.3752492914873517,
+          "away_moneyline": -184.0,
+          "away_probability": 0.6220187393526406,
+          "home_moneyline": 154.0,
+          "home_probability": 0.3779812606473595,
           "home_spread": 3.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2251,17 +2251,17 @@
       "week": 15
     },
     {
-      "away_probability": 0.4233700254022015,
+      "away_probability": 0.4227226030281085,
       "away_team": "CLE",
       "espn_event_id": "401873130",
       "game_id": "2026_15_CLE_NYG",
-      "home_probability": 0.5766299745977985,
+      "home_probability": 0.5772773969718915,
       "home_spread": -3.0,
       "home_team": "NYG",
       "kickoff": "2026-12-20T18:00:00+00:00",
       "market_favorite": "NYG",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873130/competitions/401873130/odds?limit=100",
@@ -2269,11 +2269,11 @@
       "sportsbooks": [
         {
           "away_moneyline": 127.0,
-          "away_probability": 0.42337002540220153,
-          "home_moneyline": -150.0,
-          "home_probability": 0.5766299745977985,
+          "away_probability": 0.4227226030281085,
+          "home_moneyline": -151.0,
+          "home_probability": 0.5772773969718915,
           "home_spread": -3.0,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2281,29 +2281,29 @@
       "week": 15
     },
     {
-      "away_probability": 0.3532182103610675,
+      "away_probability": 0.35201981401428717,
       "away_team": "DAL",
       "espn_event_id": "401873136",
       "game_id": "2026_15_DAL_LAR",
-      "home_probability": 0.6467817896389325,
+      "home_probability": 0.6479801859857128,
       "home_spread": -3.5,
       "home_team": "LAR",
       "kickoff": "2026-12-20T21:25:00+00:00",
       "market_favorite": "LAR",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873136/competitions/401873136/odds?limit=100",
       "sportsbook_count": 1,
       "sportsbooks": [
         {
-          "away_moneyline": 172.0,
-          "away_probability": 0.3532182103610675,
-          "home_moneyline": -206.0,
-          "home_probability": 0.6467817896389325,
+          "away_moneyline": 173.0,
+          "away_probability": 0.3520198140142872,
+          "home_moneyline": -207.0,
+          "home_probability": 0.6479801859857128,
           "home_spread": -3.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2311,29 +2311,89 @@
       "week": 15
     },
     {
-      "away_probability": 0.7245478106300121,
+      "away_probability": 0.7252784340195747,
       "away_team": "DEN",
       "espn_event_id": "401873137",
       "game_id": "2026_15_DEN_LV",
-      "home_probability": 0.27545218936998794,
+      "home_probability": 0.2747215659804253,
       "home_spread": 7.0,
       "home_team": "LV",
       "kickoff": "2026-12-20T21:25:00+00:00",
       "market_favorite": "DEN",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873137/competitions/401873137/odds?limit=100",
       "sportsbook_count": 1,
       "sportsbooks": [
         {
-          "away_moneyline": -306.0,
-          "away_probability": 0.7245478106300121,
-          "home_moneyline": 249.0,
-          "home_probability": 0.27545218936998794,
+          "away_moneyline": -307.0,
+          "away_probability": 0.7252784340195748,
+          "home_moneyline": 250.0,
+          "home_probability": 0.2747215659804253,
           "home_spread": 7.0,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
+          "sportsbook_id": "100"
+        }
+      ],
+      "spread_sportsbook_count": 1,
+      "week": 15
+    },
+    {
+      "away_probability": 0.35201981401428717,
+      "away_team": "DET",
+      "espn_event_id": "401873138",
+      "game_id": "2026_15_DET_MIN",
+      "home_probability": 0.6479801859857128,
+      "home_spread": -4.5,
+      "home_team": "MIN",
+      "kickoff": "2026-12-21T01:20:00+00:00",
+      "market_favorite": "MIN",
+      "market_type": "single_sportsbook",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
+      "season": 2026,
+      "source": "ESPN",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873138/competitions/401873138/odds?limit=100",
+      "sportsbook_count": 1,
+      "sportsbooks": [
+        {
+          "away_moneyline": 173.0,
+          "away_probability": 0.3520198140142872,
+          "home_moneyline": -207.0,
+          "home_probability": 0.6479801859857128,
+          "home_spread": -4.5,
+          "sportsbook": "Draft Kings",
+          "sportsbook_id": "100"
+        }
+      ],
+      "spread_sportsbook_count": 1,
+      "week": 15
+    },
+    {
+      "away_probability": 0.5198237885462555,
+      "away_team": "IND",
+      "espn_event_id": "401873131",
+      "game_id": "2026_15_IND_TEN",
+      "home_probability": 0.48017621145374445,
+      "home_spread": 1.5,
+      "home_team": "TEN",
+      "kickoff": "2026-12-20T18:00:00+00:00",
+      "market_favorite": "IND",
+      "market_type": "single_sportsbook",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
+      "season": 2026,
+      "source": "ESPN",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873131/competitions/401873131/odds?limit=100",
+      "sportsbook_count": 1,
+      "sportsbooks": [
+        {
+          "away_moneyline": -118.0,
+          "away_probability": 0.5198237885462554,
+          "home_moneyline": 100.0,
+          "home_probability": 0.48017621145374445,
+          "home_spread": 1.5,
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2342,19 +2402,19 @@
     },
     {
       "away_probability": 0.3532182103610675,
-      "away_team": "DET",
-      "espn_event_id": "401873138",
-      "game_id": "2026_15_DET_MIN",
+      "away_team": "JAX",
+      "espn_event_id": "401873132",
+      "game_id": "2026_15_JAX_HOU",
       "home_probability": 0.6467817896389325,
-      "home_spread": -4.5,
-      "home_team": "MIN",
-      "kickoff": "2026-12-21T01:20:00+00:00",
-      "market_favorite": "MIN",
+      "home_spread": -3.5,
+      "home_team": "HOU",
+      "kickoff": "2026-12-20T18:00:00+00:00",
+      "market_favorite": "HOU",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
-      "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873138/competitions/401873138/odds?limit=100",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873132/competitions/401873132/odds?limit=100",
       "sportsbook_count": 1,
       "sportsbooks": [
         {
@@ -2362,68 +2422,8 @@
           "away_probability": 0.3532182103610675,
           "home_moneyline": -206.0,
           "home_probability": 0.6467817896389325,
-          "home_spread": -4.5,
-          "sportsbook": "DraftKings",
-          "sportsbook_id": "100"
-        }
-      ],
-      "spread_sportsbook_count": 1,
-      "week": 15
-    },
-    {
-      "away_probability": 0.5207877461706784,
-      "away_team": "IND",
-      "espn_event_id": "401873131",
-      "game_id": "2026_15_IND_TEN",
-      "home_probability": 0.47921225382932164,
-      "home_spread": 1.5,
-      "home_team": "TEN",
-      "kickoff": "2026-12-20T18:00:00+00:00",
-      "market_favorite": "IND",
-      "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
-      "season": 2026,
-      "source": "ESPN",
-      "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873131/competitions/401873131/odds?limit=100",
-      "sportsbook_count": 1,
-      "sportsbooks": [
-        {
-          "away_moneyline": -119.0,
-          "away_probability": 0.5207877461706784,
-          "home_moneyline": 100.0,
-          "home_probability": 0.47921225382932164,
-          "home_spread": 1.5,
-          "sportsbook": "DraftKings",
-          "sportsbook_id": "100"
-        }
-      ],
-      "spread_sportsbook_count": 1,
-      "week": 15
-    },
-    {
-      "away_probability": 0.35442449596188486,
-      "away_team": "JAX",
-      "espn_event_id": "401873132",
-      "game_id": "2026_15_JAX_HOU",
-      "home_probability": 0.6455755040381151,
-      "home_spread": -3.5,
-      "home_team": "HOU",
-      "kickoff": "2026-12-20T18:00:00+00:00",
-      "market_favorite": "HOU",
-      "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
-      "season": 2026,
-      "source": "ESPN",
-      "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873132/competitions/401873132/odds?limit=100",
-      "sportsbook_count": 1,
-      "sportsbooks": [
-        {
-          "away_moneyline": 171.0,
-          "away_probability": 0.35442449596188486,
-          "home_moneyline": -205.0,
-          "home_probability": 0.6455755040381151,
           "home_spread": -3.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2431,29 +2431,29 @@
       "week": 15
     },
     {
-      "away_probability": 0.12653819363826335,
+      "away_probability": 0.12822049131216295,
       "away_team": "MIA",
       "espn_event_id": "401873133",
       "game_id": "2026_15_MIA_GB",
-      "home_probability": 0.8734618063617366,
+      "home_probability": 0.871779508687837,
       "home_spread": -14.0,
       "home_team": "GB",
       "kickoff": "2026-12-20T18:00:00+00:00",
       "market_favorite": "GB",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873133/competitions/401873133/odds?limit=100",
       "sportsbook_count": 1,
       "sportsbooks": [
         {
-          "away_moneyline": 660.0,
-          "away_probability": 0.12653819363826327,
-          "home_moneyline": -990.0,
-          "home_probability": 0.8734618063617366,
+          "away_moneyline": 650.0,
+          "away_probability": 0.12822049131216298,
+          "home_moneyline": -970.0,
+          "home_probability": 0.871779508687837,
           "home_spread": -14.0,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2461,17 +2461,17 @@
       "week": 15
     },
     {
-      "away_probability": 0.1770670150175282,
+      "away_probability": 0.1770317256135614,
       "away_team": "NE",
       "espn_event_id": "401873139",
       "game_id": "2026_15_NE_KC",
-      "home_probability": 0.8229329849824718,
+      "home_probability": 0.8229682743864386,
       "home_spread": -10.5,
       "home_team": "KC",
       "kickoff": "2026-12-22T01:15:00+00:00",
       "market_favorite": "KC",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873139/competitions/401873139/odds?limit=100",
@@ -2479,11 +2479,11 @@
       "sportsbooks": [
         {
           "away_moneyline": 443.0,
-          "away_probability": 0.17706701501752808,
-          "home_moneyline": -594.0,
-          "home_probability": 0.8229329849824718,
+          "away_probability": 0.1770317256135614,
+          "home_moneyline": -595.0,
+          "home_probability": 0.8229682743864386,
           "home_spread": -10.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2491,29 +2491,29 @@
       "week": 15
     },
     {
-      "away_probability": 0.27783153180549025,
+      "away_probability": 0.27857862377991593,
       "away_team": "NO",
       "espn_event_id": "401873134",
       "game_id": "2026_15_NO_TB",
-      "home_probability": 0.7221684681945097,
+      "home_probability": 0.7214213762200841,
       "home_spread": -6.5,
       "home_team": "TB",
       "kickoff": "2026-12-20T18:00:00+00:00",
       "market_favorite": "TB",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873134/competitions/401873134/odds?limit=100",
       "sportsbook_count": 1,
       "sportsbooks": [
         {
-          "away_moneyline": 246.0,
-          "away_probability": 0.2778315318054903,
-          "home_moneyline": -302.0,
-          "home_probability": 0.7221684681945097,
+          "away_moneyline": 245.0,
+          "away_probability": 0.278578623779916,
+          "home_moneyline": -301.0,
+          "home_probability": 0.7214213762200841,
           "home_spread": -6.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2521,29 +2521,29 @@
       "week": 15
     },
     {
-      "away_probability": 0.6829701845370082,
+      "away_probability": 0.6775175510359392,
       "away_team": "NYJ",
       "espn_event_id": "401873135",
       "game_id": "2026_15_NYJ_ARI",
-      "home_probability": 0.3170298154629918,
+      "home_probability": 0.3224824489640608,
       "home_spread": 5.5,
       "home_team": "ARI",
       "kickoff": "2026-12-20T21:05:00+00:00",
       "market_favorite": "NYJ",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873135/competitions/401873135/odds?limit=100",
       "sportsbook_count": 1,
       "sportsbooks": [
         {
-          "away_moneyline": -246.0,
-          "away_probability": 0.6829701845370082,
-          "home_moneyline": 203.0,
-          "home_probability": 0.3170298154629918,
+          "away_moneyline": -239.0,
+          "away_probability": 0.6775175510359391,
+          "home_moneyline": 198.0,
+          "home_probability": 0.3224824489640608,
           "home_spread": 5.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2551,29 +2551,29 @@
       "week": 15
     },
     {
-      "away_probability": 0.84375,
+      "away_probability": 0.8517120517659746,
       "away_team": "SEA",
       "espn_event_id": "401873125",
       "game_id": "2026_15_SEA_PHI",
-      "home_probability": 0.15625,
+      "home_probability": 0.14828794823402536,
       "home_spread": 11.5,
       "home_team": "PHI",
       "kickoff": "2026-12-19T22:00:00+00:00",
       "market_favorite": "SEA",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873125/competitions/401873125/odds?limit=100",
       "sportsbook_count": 1,
       "sportsbooks": [
         {
-          "away_moneyline": -720.0,
-          "away_probability": 0.8437500000000001,
-          "home_moneyline": 515.0,
-          "home_probability": 0.15625,
+          "away_moneyline": -780.0,
+          "away_probability": 0.8517120517659748,
+          "home_moneyline": 548.0,
+          "home_probability": 0.14828794823402536,
           "home_spread": 11.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2621,7 +2621,7 @@
       "kickoff": "2026-12-27T18:00:00+00:00",
       "market_favorite": "NO",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873148/competitions/401873148/odds?limit=100",
@@ -2633,7 +2633,7 @@
           "home_moneyline": -177.0,
           "home_probability": 0.6140609978682792,
           "home_spread": -3.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2651,7 +2651,7 @@
       "kickoff": "2026-12-25T21:30:00+00:00",
       "market_favorite": "BUF",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873142/competitions/401873142/odds?limit=100",
@@ -2663,7 +2663,7 @@
           "home_moneyline": 131.0,
           "home_probability": 0.41595302177636406,
           "home_spread": 2.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2681,7 +2681,7 @@
       "kickoff": "2026-12-27T18:00:00+00:00",
       "market_favorite": "PIT",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873144/competitions/401873144/odds?limit=100",
@@ -2693,7 +2693,7 @@
           "home_moneyline": -131.0,
           "home_probability": 0.5447468516584222,
           "home_spread": -1.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2711,7 +2711,7 @@
       "kickoff": "2026-12-26T21:30:00+00:00",
       "market_favorite": "CIN",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873145/competitions/401873145/odds?limit=100",
@@ -2723,7 +2723,7 @@
           "home_moneyline": 369.0,
           "home_probability": 0.20497762268513592,
           "home_spread": 7.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2741,7 +2741,7 @@
       "kickoff": "2026-12-27T18:00:00+00:00",
       "market_favorite": "BAL",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873149/competitions/401873149/odds?limit=100",
@@ -2753,7 +2753,7 @@
           "home_moneyline": -129.0,
           "home_probability": 0.5407232105252603,
           "home_spread": -2.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2771,7 +2771,7 @@
       "kickoff": "2026-12-25T18:00:00+00:00",
       "market_favorite": "CHI",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873141/competitions/401873141/odds?limit=100",
@@ -2783,7 +2783,7 @@
           "home_moneyline": -230.0,
           "home_probability": 0.6697688381867308,
           "home_spread": -4.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2801,7 +2801,7 @@
       "kickoff": "2026-12-25T01:15:00+00:00",
       "market_favorite": "HOU",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873140/competitions/401873140/odds?limit=100",
@@ -2813,7 +2813,7 @@
           "home_moneyline": 252.0,
           "home_probability": 0.2731148414601652,
           "home_spread": 6.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2831,7 +2831,7 @@
       "kickoff": "2026-12-28T01:20:00+00:00",
       "market_favorite": "JAX",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873154/competitions/401873154/odds?limit=100",
@@ -2843,7 +2843,7 @@
           "home_moneyline": 157.0,
           "home_probability": 0.3738975234174495,
           "home_spread": 3.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2861,7 +2861,7 @@
       "kickoff": "2026-12-27T18:00:00+00:00",
       "market_favorite": "LAC",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873150/competitions/401873150/odds?limit=100",
@@ -2873,7 +2873,7 @@
           "home_moneyline": 161.0,
           "home_probability": 0.3681662295743393,
           "home_spread": 3.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2891,7 +2891,7 @@
       "kickoff": "2026-12-26T01:15:00+00:00",
       "market_favorite": "SEA",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873143/competitions/401873143/odds?limit=100",
@@ -2903,7 +2903,7 @@
           "home_moneyline": -231.0,
           "home_probability": 0.6708170896650489,
           "home_spread": -4.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2921,7 +2921,7 @@
       "kickoff": "2026-12-27T18:00:00+00:00",
       "market_favorite": "NYJ",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873151/competitions/401873151/odds?limit=100",
@@ -2933,7 +2933,7 @@
           "home_moneyline": -138.0,
           "home_probability": 0.5571763480072937,
           "home_spread": -2.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2951,7 +2951,7 @@
       "kickoff": "2026-12-29T01:15:00+00:00",
       "market_favorite": "DET",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873155/competitions/401873155/odds?limit=100",
@@ -2963,7 +2963,7 @@
           "home_moneyline": -280.0,
           "home_probability": 0.7079618813403012,
           "home_spread": -6.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -2981,7 +2981,7 @@
       "kickoff": "2026-12-27T21:25:00+00:00",
       "market_favorite": "SF",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873153/competitions/401873153/odds?limit=100",
@@ -2993,7 +2993,7 @@
           "home_moneyline": 117.0,
           "home_probability": 0.44282365199270646,
           "home_spread": 2.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -3011,7 +3011,7 @@
       "kickoff": "2026-12-27T18:00:00+00:00",
       "market_favorite": "TB",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873146/competitions/401873146/odds?limit=100",
@@ -3023,7 +3023,7 @@
           "home_moneyline": 161.0,
           "home_probability": 0.3681662295743393,
           "home_spread": 3.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -3041,7 +3041,7 @@
       "kickoff": "2026-12-27T21:05:00+00:00",
       "market_favorite": "LV",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873152/competitions/401873152/odds?limit=100",
@@ -3053,7 +3053,7 @@
           "home_moneyline": -147.0,
           "home_probability": 0.5713889081696397,
           "home_spread": -2.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
@@ -3071,7 +3071,7 @@
       "kickoff": "2026-12-27T01:00:00+00:00",
       "market_favorite": "MIN",
       "market_type": "single_sportsbook",
-      "observed_at": "2026-12-19T12:28:30.410904+00:00",
+      "observed_at": "2026-12-19T17:38:45.864791+00:00",
       "season": 2026,
       "source": "ESPN",
       "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873147/competitions/401873147/odds?limit=100",
@@ -3083,7 +3083,7 @@
           "home_moneyline": -292.0,
           "home_probability": 0.7157277948598945,
           "home_spread": -6.5,
-          "sportsbook": "DraftKings",
+          "sportsbook": "Draft Kings",
           "sportsbook_id": "100"
         }
       ],
