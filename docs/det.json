@@ -3864,13 +3864,13 @@
       "is_home": false,
       "opponent": "MIN",
       "opponent_statistics": null,
-      "points_against": null,
-      "points_for": null,
-      "result": null,
-      "score": null,
+      "points_against": 24,
+      "points_for": 27,
+      "result": "W",
+      "score": "27-24",
       "source_game_id": "2026_15_DET_MIN",
       "statistics": null,
-      "status": "scheduled",
+      "status": "final",
       "week": 15
     },
     {
@@ -4062,12 +4062,12 @@
     "timeouts": 32
   },
   "summary": {
-    "games_played": 13,
-    "points_against": 295,
-    "points_for": 374,
-    "record": "10-3-0",
+    "games_played": 14,
+    "points_against": 319,
+    "points_for": 401,
+    "record": "11-3-0",
     "season": 2026,
     "team": "DET",
-    "win_pct": 0.769
+    "win_pct": 0.786
   }
 }
