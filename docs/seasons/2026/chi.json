@@ -4160,13 +4160,13 @@
       "is_home": true,
       "opponent": "GB",
       "opponent_statistics": null,
-      "points_against": null,
-      "points_for": null,
-      "result": null,
-      "score": null,
+      "points_against": 19,
+      "points_for": 21,
+      "result": "W",
+      "score": "21-19",
       "source_game_id": "2026_16_GB_CHI",
       "statistics": null,
-      "status": "scheduled",
+      "status": "final",
       "week": 16
     },
     {
@@ -4342,12 +4342,12 @@
     "timeouts": 36
   },
   "summary": {
-    "games_played": 14,
-    "points_against": 298,
-    "points_for": 385,
-    "record": "11-3-0",
+    "games_played": 15,
+    "points_against": 317,
+    "points_for": 406,
+    "record": "12-3-0",
     "season": 2026,
     "team": "CHI",
-    "win_pct": 0.786
+    "win_pct": 0.8
   }
 }
