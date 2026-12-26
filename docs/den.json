@@ -4160,13 +4160,13 @@
       "is_home": true,
       "opponent": "BUF",
       "opponent_statistics": null,
-      "points_against": null,
-      "points_for": null,
-      "result": null,
-      "score": null,
+      "points_against": 24,
+      "points_for": 20,
+      "result": "L",
+      "score": "20-24",
       "source_game_id": "2026_16_BUF_DEN",
       "statistics": null,
-      "status": "scheduled",
+      "status": "final",
       "week": 16
     },
     {
@@ -4342,12 +4342,12 @@
     "timeouts": 51
   },
   "summary": {
-    "games_played": 14,
-    "points_against": 299,
-    "points_for": 337,
-    "record": "11-3-0",
+    "games_played": 15,
+    "points_against": 323,
+    "points_for": 357,
+    "record": "11-4-0",
     "season": 2026,
     "team": "DEN",
-    "win_pct": 0.786
+    "win_pct": 0.733
   }
 }

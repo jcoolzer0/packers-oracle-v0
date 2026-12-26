@@ -4160,13 +4160,13 @@
       "is_home": true,
       "opponent": "LAR",
       "opponent_statistics": null,
-      "points_against": null,
-      "points_for": null,
-      "result": null,
-      "score": null,
+      "points_against": 13,
+      "points_for": 20,
+      "result": "W",
+      "score": "20-13",
       "source_game_id": "2026_16_LA_SEA",
       "statistics": null,
-      "status": "scheduled",
+      "status": "final",
       "week": 16
     },
     {
@@ -4342,12 +4342,12 @@
     "timeouts": 64
   },
   "summary": {
-    "games_played": 14,
-    "points_against": 232,
-    "points_for": 339,
-    "record": "9-5-0",
+    "games_played": 15,
+    "points_against": 245,
+    "points_for": 359,
+    "record": "10-5-0",
     "season": 2026,
     "team": "SEA",
-    "win_pct": 0.643
+    "win_pct": 0.667
   }
 }

@@ -1,28 +1,28 @@
 {
-  "collected_at": "2026-12-25T23:55:21.405903+00:00",
-  "completed_games": 226,
+  "collected_at": "2026-12-26T05:44:01.837395+00:00",
+  "completed_games": 228,
   "files_sha256": {
-    "LA.json": "3a9805dfc79fccf97712946abe28b044655c1ed5d286f22197cfcfa0fda9349c",
+    "LA.json": "011c4e10962edd537a357be0edc8dac7ef9996c4e718ac9986f057940cf90aa1",
     "ari.json": "d2ad243bfba62e9c8abb244058e040a685f0202c0b049bd2730afb98dc1e9705",
     "atl.json": "941b0b4be1a7443242e9e04bfe0bdfea0df8bf0b2d416b0ec79592f5bf63c2e8",
     "bal.json": "28a8922af215cff13afe110cac195cd9196f4f06517da82ef1ade03490eccfa3",
-    "buf.json": "73ca702cd57104edd07143bedac123d2daacdbaa512253fd88affbae52e39a9b",
+    "buf.json": "c1a00eecd9871329c309ed11928fe3be0924310268c8f0a9ad3e4e87cf01d85c",
     "car.json": "3798726c2b0f3a8a4b5e851d7773cf9dc133354d516f4a02d3d780c55eb240b5",
     "chi.json": "d0058eef7dceb9177842d071e0f664e3b0d0fa42fe6c60f4fd6f5634cd4e01c8",
     "cin.json": "b9af25f7e21e044eb9b69ac3fea294208ec02c60341a3b95d2456df3c414d5d0",
     "cle.json": "ff43c25e62c3462eecef6d0914c7ea593385bc23a40b8e3bca0b57c4a4611eca",
     "dal.json": "ce8cd39e4fe51ba41cd542f256279086f4429d03b228e38546790e37e1b7f9a7",
-    "data.json": "ff4c8bf242935cfe54d50fd462c229fb8baeea8c6c3825d7eb63bf3599186dfb",
-    "den.json": "22b78d04d687728293aca19f229445b83c95517a5ee7d672f93e9aae6320f502",
+    "data.json": "544291e5504ba569cc0f3c83b02aba62d2c8938325066ebcf3f7e1138a44d04a",
+    "den.json": "bbd8e08546cec79a65b134e62f64af744765c2c586de29506ae416eae7fcdba6",
     "det.json": "9ab6895d8b10f25562e9d8a1fe1deffb66248f2f9bac459c7a0d6637d535cc6f",
     "gb.json": "7676db6699ebbb7577638588ee16739c0abce7096507f6b9b939a1205855be1c",
     "hou.json": "07a5b0eae27346ac8fcc7b8ef585e93d400e92094557b9c69b2352b6fe86aa53",
     "ind.json": "f0238f089bf36cf2731c938f187baa1f5ccde30c1b3b0ba6a64b3aab6f62fa47",
     "jax.json": "c9eadf3085ce74f0b44e5e46c50879e91dc5ae67a1d7b2cd2ced6fe4115c50eb",
     "kc.json": "13a1def75ebbfcfb670ab4d5531a2f8cd5bf457a57abacc5b9460217f0a88e64",
-    "la.json": "3a9805dfc79fccf97712946abe28b044655c1ed5d286f22197cfcfa0fda9349c",
+    "la.json": "011c4e10962edd537a357be0edc8dac7ef9996c4e718ac9986f057940cf90aa1",
     "lac.json": "d2d387624a09afd083a7617fa06d4324a93a3d6a6b53b8edc2ed7c27f5b44804",
-    "lar.json": "3a9805dfc79fccf97712946abe28b044655c1ed5d286f22197cfcfa0fda9349c",
+    "lar.json": "011c4e10962edd537a357be0edc8dac7ef9996c4e718ac9986f057940cf90aa1",
     "lv.json": "175f9457828b8e19ae744df9c1b18ff933dbf70175fbce4fe8076239a9eaa2b3",
     "mia.json": "93697f28db08c591b9a3db89c631a21baca72d483ca7fd352f4db43a5d9e644b",
     "min.json": "ec5f57a1f61acbaa16b7c562411fd376ff82a1f56dea68063edc38af0666b5ff",
@@ -32,8 +32,8 @@
     "nyj.json": "8443c1d56359fc0f6190184cbbe0315048a18161e24ed5b184e9427d66e4891b",
     "phi.json": "c184a19855b480f238bf056fd5c875aedaf2aa9dcca0917f0d5c56ced9427dca",
     "pit.json": "23b6f9bbff5f81a51e624cd83ba8a72575d0db84f67c0664e9b1f77cb13755a4",
-    "schedule.json": "3817d26de63a249ee83b5e625a6f56d83113611ec939fc85eefaaf2f7d1c7f5a",
-    "sea.json": "4be0443f24e41a3b8de34e75fdc039c055af9d509adc18c4435b97eca37b02d7",
+    "schedule.json": "2d3eebbed01fd001f4960b05a50a428b14407512e5234015481bd13fd02eea39",
+    "sea.json": "0042c455fc6dfc5764911ec26e18f81991c5eea17c0a9794ddfeb6a6504677cf",
     "sf.json": "894250c2bd21b00b88ba3f3d7e8b4bb5c640d54ef6681cec5be3793e90c5f210",
     "tb.json": "306e3f29d3496fef89bd5adbc52f6c2379cb079540f094ecfd8974e4fd026fd8",
     "team_stats.json": "560b912b0fc77646f7607b2f40f34e6bc4ec369d303a2b4ae015f2045f364d1a",
@@ -45,15 +45,37 @@
   "quality": {
     "missing_game_statistics": [
       {
+        "game_id": "2026_16_BUF_DEN",
+        "team": "DEN"
+      },
+      {
+        "game_id": "2026_16_BUF_DEN",
+        "team": "BUF"
+      },
+      {
         "game_id": "2026_16_GB_CHI",
         "team": "CHI"
       },
       {
         "game_id": "2026_16_GB_CHI",
         "team": "GB"
+      },
+      {
+        "game_id": "2026_16_LAR_SEA",
+        "team": "SEA"
+      },
+      {
+        "game_id": "2026_16_LAR_SEA",
+        "team": "LAR"
       }
     ],
     "statistics_coverage_mismatches": [
+      {
+        "schedule_games": 15,
+        "season_stat_games": 14,
+        "team": "BUF",
+        "weekly_stat_games": 14
+      },
       {
         "schedule_games": 15,
         "season_stat_games": 14,
@@ -63,7 +85,25 @@
       {
         "schedule_games": 15,
         "season_stat_games": 14,
+        "team": "DEN",
+        "weekly_stat_games": 14
+      },
+      {
+        "schedule_games": 15,
+        "season_stat_games": 14,
         "team": "GB",
+        "weekly_stat_games": 14
+      },
+      {
+        "schedule_games": 15,
+        "season_stat_games": 14,
+        "team": "LAR",
+        "weekly_stat_games": 14
+      },
+      {
+        "schedule_games": 15,
+        "season_stat_games": 14,
+        "team": "SEA",
         "weekly_stat_games": 14
       }
     ]
@@ -75,7 +115,7 @@
   "season_type": "REG",
   "sources": [
     {
-      "sha256": "1d71b6d652c5dbda5e59451cc18c2fc77602aabb94d315e1ae3dfd9ba272297a",
+      "sha256": "a1dbb03d1a52cab7a3af47393e88a60ab58daa96b07084a0b1f1f15d80e4b723",
       "status": "available",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
