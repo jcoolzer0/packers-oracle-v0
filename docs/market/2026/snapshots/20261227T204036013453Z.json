@@ -1,0 +1,125 @@
+{
+  "observations": [
+    {
+      "away_probability": 0.4372278664731495,
+      "away_team": "TEN",
+      "espn_event_id": "401873152",
+      "game_id": "2026_16_TEN_LV",
+      "home_probability": 0.5627721335268505,
+      "home_spread": -2.5,
+      "home_team": "LV",
+      "kickoff": "2026-12-27T21:05:00+00:00",
+      "market_favorite": "LV",
+      "market_type": "single_sportsbook",
+      "observed_at": "2026-12-27T20:40:36.013453+00:00",
+      "season": 2026,
+      "source": "ESPN",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873152/competitions/401873152/odds?limit=100",
+      "sportsbook_count": 1,
+      "sportsbooks": [
+        {
+          "away_moneyline": 120.0,
+          "away_probability": 0.4372278664731495,
+          "home_moneyline": -141.0,
+          "home_probability": 0.5627721335268505,
+          "home_spread": -2.5,
+          "sportsbook": "DraftKings",
+          "sportsbook_id": "100"
+        }
+      ],
+      "spread_sportsbook_count": 1,
+      "week": 16
+    },
+    {
+      "away_probability": 0.5467333541731791,
+      "away_team": "SF",
+      "espn_event_id": "401873153",
+      "game_id": "2026_16_SF_KC",
+      "home_probability": 0.45326664582682086,
+      "home_spread": 2.5,
+      "home_team": "KC",
+      "kickoff": "2026-12-27T21:25:00+00:00",
+      "market_favorite": "SF",
+      "market_type": "single_sportsbook",
+      "observed_at": "2026-12-27T20:40:36.013453+00:00",
+      "season": 2026,
+      "source": "ESPN",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873153/competitions/401873153/odds?limit=100",
+      "sportsbook_count": 1,
+      "sportsbooks": [
+        {
+          "away_moneyline": -132.0,
+          "away_probability": 0.5467333541731791,
+          "home_moneyline": 112.0,
+          "home_probability": 0.45326664582682086,
+          "home_spread": 2.5,
+          "sportsbook": "DraftKings",
+          "sportsbook_id": "100"
+        }
+      ],
+      "spread_sportsbook_count": 1,
+      "week": 16
+    },
+    {
+      "away_probability": 0.6159669649002064,
+      "away_team": "JAX",
+      "espn_event_id": "401873154",
+      "game_id": "2026_16_JAX_DAL",
+      "home_probability": 0.38403303509979353,
+      "home_spread": 3.0,
+      "home_team": "DAL",
+      "kickoff": "2026-12-28T01:20:00+00:00",
+      "market_favorite": "JAX",
+      "market_type": "single_sportsbook",
+      "observed_at": "2026-12-27T20:40:36.013453+00:00",
+      "season": 2026,
+      "source": "ESPN",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873154/competitions/401873154/odds?limit=100",
+      "sportsbook_count": 1,
+      "sportsbooks": [
+        {
+          "away_moneyline": -179.0,
+          "away_probability": 0.6159669649002064,
+          "home_moneyline": 150.0,
+          "home_probability": 0.38403303509979353,
+          "home_spread": 3.0,
+          "sportsbook": "DraftKings",
+          "sportsbook_id": "100"
+        }
+      ],
+      "spread_sportsbook_count": 1,
+      "week": 16
+    },
+    {
+      "away_probability": 0.286020999382371,
+      "away_team": "NYG",
+      "espn_event_id": "401873155",
+      "game_id": "2026_16_NYG_DET",
+      "home_probability": 0.713979000617629,
+      "home_spread": -6.0,
+      "home_team": "DET",
+      "kickoff": "2026-12-29T01:15:00+00:00",
+      "market_favorite": "DET",
+      "market_type": "single_sportsbook",
+      "observed_at": "2026-12-27T20:40:36.013453+00:00",
+      "season": 2026,
+      "source": "ESPN",
+      "source_url": "https://sports.core.api.espn.com/v2/sports/football/leagues/nfl/events/401873155/competitions/401873155/odds?limit=100",
+      "sportsbook_count": 1,
+      "sportsbooks": [
+        {
+          "away_moneyline": 236.0,
+          "away_probability": 0.28602099938237113,
+          "home_moneyline": -289.0,
+          "home_probability": 0.713979000617629,
+          "home_spread": -6.0,
+          "sportsbook": "DraftKings",
+          "sportsbook_id": "100"
+        }
+      ],
+      "spread_sportsbook_count": 1,
+      "week": 16
+    }
+  ],
+  "schema_version": 1
+}
