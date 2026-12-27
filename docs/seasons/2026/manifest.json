@@ -1,5 +1,5 @@
 {
-  "collected_at": "2026-12-27T08:44:05.108514+00:00",
+  "collected_at": "2026-12-27T16:04:35.676347+00:00",
   "completed_games": 230,
   "files_sha256": {
     "LA.json": "879c8673fa918719c609ee8c72714c34372d1bfda2a0decfc7e7b58f3a977c40",
@@ -12,7 +12,7 @@
     "cin.json": "b27e74b9e33cb079ce4dd681cef72d77fbdb96565c535ef5405484491e43e3f2",
     "cle.json": "ff43c25e62c3462eecef6d0914c7ea593385bc23a40b8e3bca0b57c4a4611eca",
     "dal.json": "ce8cd39e4fe51ba41cd542f256279086f4429d03b228e38546790e37e1b7f9a7",
-    "data.json": "398abe2b87d7ae6826ac9973236f62d4e5ee8605480e77832db1abe8f98ae167",
+    "data.json": "74f737ec992ceac2fff475a360b2ab888897a4d5dfc729d5357a9499bfd16052",
     "den.json": "b314e3835720d2caef36c0215c2b4ba94988bdc11664c0769909df3336391f1b",
     "det.json": "9ab6895d8b10f25562e9d8a1fe1deffb66248f2f9bac459c7a0d6637d535cc6f",
     "gb.json": "3523ea987a2b69b9cfc6d9c2bde8d886a22667998b736805afdc0962562001cf",
@@ -32,7 +32,7 @@
     "nyj.json": "8443c1d56359fc0f6190184cbbe0315048a18161e24ed5b184e9427d66e4891b",
     "phi.json": "c184a19855b480f238bf056fd5c875aedaf2aa9dcca0917f0d5c56ced9427dca",
     "pit.json": "23b6f9bbff5f81a51e624cd83ba8a72575d0db84f67c0664e9b1f77cb13755a4",
-    "schedule.json": "0290987ae29b999e5cf28ce24006f40f5d1d985babc22dc0a0f65e5875547a50",
+    "schedule.json": "ff155c0379da3e054f9d74479ec76c1ffd0ea24207dde2ce0d170acf9605935c",
     "sea.json": "e45cd48d25d4d7a5a1ef7a7f7faab3bf3223ae5b427e731ba7c6cf10b6517828",
     "sf.json": "894250c2bd21b00b88ba3f3d7e8b4bb5c640d54ef6681cec5be3793e90c5f210",
     "tb.json": "306e3f29d3496fef89bd5adbc52f6c2379cb079540f094ecfd8974e4fd026fd8",
@@ -53,7 +53,7 @@
   "season_type": "REG",
   "sources": [
     {
-      "sha256": "0e9c153af2b4a47197e4b543f2ab3cb66e9aac79bca551d38f64ac9adca404eb",
+      "sha256": "1b55aa927e36aae515b38e3ea5d5b512169cba4feaf87c60f6533432223f5469",
       "status": "available",
       "url": "https://raw.githubusercontent.com/nflverse/nfldata/master/data/games.csv"
     },
