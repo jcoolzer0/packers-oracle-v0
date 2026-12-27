@@ -4160,13 +4160,13 @@
       "is_home": true,
       "opponent": "CIN",
       "opponent_statistics": null,
-      "points_against": null,
-      "points_for": null,
-      "result": null,
-      "score": null,
+      "points_against": 41,
+      "points_for": 23,
+      "result": "L",
+      "score": "23-41",
       "source_game_id": "2026_16_CIN_IND",
       "statistics": null,
-      "status": "scheduled",
+      "status": "final",
       "week": 16
     },
     {
@@ -4342,12 +4342,12 @@
     "timeouts": 51
   },
   "summary": {
-    "games_played": 14,
-    "points_against": 351,
-    "points_for": 282,
-    "record": "4-10-0",
+    "games_played": 15,
+    "points_against": 392,
+    "points_for": 305,
+    "record": "4-11-0",
     "season": 2026,
     "team": "IND",
-    "win_pct": 0.286
+    "win_pct": 0.267
   }
 }
