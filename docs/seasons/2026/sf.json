@@ -4160,13 +4160,13 @@
       "is_home": false,
       "opponent": "KC",
       "opponent_statistics": null,
-      "points_against": null,
-      "points_for": null,
-      "result": null,
-      "score": null,
+      "points_against": 20,
+      "points_for": 9,
+      "result": "L",
+      "score": "9-20",
       "source_game_id": "2026_16_SF_KC",
       "statistics": null,
-      "status": "scheduled",
+      "status": "final",
       "week": 16
     },
     {
@@ -4342,12 +4342,12 @@
     "timeouts": 39
   },
   "summary": {
-    "games_played": 14,
-    "points_against": 279,
-    "points_for": 427,
-    "record": "13-1-0",
+    "games_played": 15,
+    "points_against": 299,
+    "points_for": 436,
+    "record": "13-2-0",
     "season": 2026,
     "team": "SF",
-    "win_pct": 0.929
+    "win_pct": 0.867
   }
 }

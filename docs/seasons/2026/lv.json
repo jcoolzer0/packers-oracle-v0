@@ -4160,13 +4160,13 @@
       "is_home": true,
       "opponent": "TEN",
       "opponent_statistics": null,
-      "points_against": null,
-      "points_for": null,
-      "result": null,
-      "score": null,
+      "points_against": 10,
+      "points_for": 16,
+      "result": "W",
+      "score": "16-10",
       "source_game_id": "2026_16_TEN_LV",
       "statistics": null,
-      "status": "scheduled",
+      "status": "final",
       "week": 16
     },
     {
@@ -4342,12 +4342,12 @@
     "timeouts": 52
   },
   "summary": {
-    "games_played": 14,
-    "points_against": 412,
-    "points_for": 339,
-    "record": "5-9-0",
+    "games_played": 15,
+    "points_against": 422,
+    "points_for": 355,
+    "record": "6-9-0",
     "season": 2026,
     "team": "LV",
-    "win_pct": 0.357
+    "win_pct": 0.4
   }
 }
